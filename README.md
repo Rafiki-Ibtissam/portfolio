@@ -20,5 +20,5 @@ Passionnée par la création d'interfaces modernes et l'intégration de solution
 - **Autres :** EmailJS pour le formulaire de contact, ScrollReveal pour les animations  
 
 ## 🔗 Lien du site
-[Voir le portfolio en ligne](https://)
+[Voir le portfolio en ligne](https://ibtissam-rafiki-portfolio.netlify.app/)
 
