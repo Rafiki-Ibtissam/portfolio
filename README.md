@@ -1,14 +1,24 @@
-# Portfolio Responsive Complete
-## [Watch it on youtube](https://youtu.be/AKNvTxWOdKw)
-### Portfolio Responsive Complete
+# Portfolio d'Ibtissam Rafiki
 
-- Responsive Personal Portfolio Website HTML CSS & JavaScript.
-- Contains animations when scrolling.
-- Smooth scrolling in each section.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+Bienvenue sur mon portfolio en ligne ! Ce site présente mon profil, mes compétences et mes projets professionnels.  
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/@Bedimcode)
+---
 
-![preview img](/preview.png)
+## 🌟 À propos
+
+Je suis **Ibtissam Rafiki**, ingénieure en informatique spécialisée en développement web.  
+Passionnée par la création d'interfaces modernes et l'intégration de solutions backend robustes, j'aime travailler sur des projets complets utilisant des technologies modernes telles que **Spring Boot, Angular, React et Next.js**.  
+
+---
+
+## 💻 Technologies utilisées
+
+- **Front-end :** HTML5, CSS3, JavaScript, Tailwind CSS, React, Angular  
+- **Back-end :** Spring Boot, PHP  
+- **Bases de données :** MySQL, MongoDB  
+- **Outils DevOps :** Docker, CI/CD, Git, GitHub  
+- **Autres :** EmailJS pour le formulaire de contact, ScrollReveal pour les animations  
+
+## 🔗 Lien du site
+[Voir le portfolio en ligne](https://)
 

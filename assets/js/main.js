@@ -40,6 +40,32 @@ const scrollActive = () =>{
         }                                                    
     })
 }
+/*===== CONTACT FORM (EMAILJS) =====*/
+(function () {
+    emailjs.init("vUa-j3Nw43cp4qZkG");
+})();
+
+const contactForm = document.getElementById("contact-form");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        emailjs.sendForm(
+            "service_8jz9hm9",
+            "template_kldalg9",
+            this
+        ).then(() => {
+            alert("Message sent successfully ✅");
+            contactForm.reset();
+        }).catch((error) => {
+            alert("Failed to send message ❌");
+            console.log(error);
+        });
+    });
+}
+
+
 window.addEventListener('scroll', scrollActive)
 
 /*===== SCROLL REVEAL ANIMATION =====*/
